@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashen Glam - Book Now</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>Dashen Glam 👑</h1>
+      <button id="menuBtn">☰ Menu</button>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Book Your Appointment</h2>
+      <p>Fill this form and we will call you on WhatsApp to confirm.</p>
+
+      <form id="bookingForm">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+<br><br>
+        <label for="phone">Phone / WhatsApp Number:</label>
+        <input type="text" id="phone" placeholder="e.g. 0247746953">
+<br><br>
+        <label for="service">Choose Service:</label>
+        <select id="service">
+          <option value="">-- Choose a service --</option>
+          <option value="Wigging">Wigging</option>
+          <option value="Hair Straightening">Hair Straightening</option>
+          <option value="Bobbing">Bobbing</option>
+          <option value="Heatless Curling">Heatless Curling</option>
+          <option value="Wig Reconstruction">Wig Reconstruction</option>
+        </select>
+<br><br>
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date">
+<br><br>
+        <p id="message"></p>
+
+        <button type="submit" class="button">Book Now</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dashen Glam - KNUST Adoma Hostel, Ayeduase | 0247746953</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
